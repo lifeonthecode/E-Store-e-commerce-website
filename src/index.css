@@ -1,0 +1,39 @@
+
+/* google font poppins  */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+/* tailwind css  */
+@import "tailwindcss";
+
+/* daisy ui  */
+@plugin "daisyui";
+
+
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+
+.swiper-button-prev, .swiper-button-next {
+    width: 48px;
+    height: 48px;
+    color: #3e3e3e !important;
+    background: #f5f6f8;
+    border-radius: 100%;
+    padding: 10px;
+}
+
+.swiper-pagination-bullet {
+    width: 12px !important;
+    height: 12px !important;
+    display: inline-block;
+    border-radius: 100%;
+    background: #e9e9e9;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: var(--swiper-pagination-bullet-opacity, 1);
+    background: #eb8426 !important;
+}
