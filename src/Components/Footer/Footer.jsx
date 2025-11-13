@@ -81,61 +81,64 @@ const Footer = () => {
 
 
                     {/* MOBILE FOOTER WRAPPER  */}
-                    {/* SHOP WRAPPER  */}
-                    <div className="collapse collapse-arrow bg-base-100 border border-base-300">
-                        <input type="radio" name="my-accordion-2" defaultChecked />
-                        <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">shop</div>
-                        {/* <div className="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the registration process.</div> */}
-                        <div className="collapse-content">
-                            <ul className='flex flex-col gap-3'>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>gift</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>site map</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>polka blog</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>login</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>sign in</Link></li>
-                            </ul>
-                        </div>
-                    </div>
+                    <div className="block sm:hidden">
 
-                    {/* ABOUT WRAPPER  */}
-                    <div className="collapse collapse-arrow bg-base-100 border border-base-300">
-                        <input type="radio" name="my-accordion-2" />
-                        <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">about</div>
-                        <div className="collapse-content">
-                            <ul className='flex flex-col gap-3'>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>polka, inc</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>policies</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>investors</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>careers</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>press</Link></li>
-                            </ul>
+                        {/* SHOP WRAPPER  */}
+                        <div className="collapse collapse-arrow bg-base-100 border border-base-300">
+                            <input type="radio" name="my-accordion-2" defaultChecked />
+                            <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">shop</div>
+                            {/* <div className="collapse-content text-sm">Click the "Sign Up" button in the top right corner and follow the registration process.</div> */}
+                            <div className="collapse-content">
+                                <ul className='flex flex-col gap-3'>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>gift</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>site map</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>polka blog</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>login</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>sign in</Link></li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
 
-                    {/* SELL WRAPPER  */}
-                    <div className="collapse collapse-arrow bg-base-100 border border-base-300">
-                        <input type="radio" name="my-accordion-2" />
-                        <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">sell</div>
-                        <div className="collapse-content text-sm">
-                            <ul className='flex flex-col gap-3'>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>sell on polka</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>teams</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>forums</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>affiliates</Link></li>
-                            </ul>
+                        {/* ABOUT WRAPPER  */}
+                        <div className="collapse collapse-arrow bg-base-100 border border-base-300">
+                            <input type="radio" name="my-accordion-2" />
+                            <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">about</div>
+                            <div className="collapse-content">
+                                <ul className='flex flex-col gap-3'>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>polka, inc</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>policies</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>investors</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>careers</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>press</Link></li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
 
-                    {/* HELP WRAPPER  */}
-                    <div className="collapse collapse-arrow bg-base-100 border border-base-300">
-                        <input type="radio" name="my-accordion-2" />
-                        <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">help</div>
-                        <div className="collapse-content">
-                            <ul className='flex flex-col gap-3'>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>help center</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>trust and safety</Link></li>
-                                <li><Link className='text-sm text-[#292929] font-normal capitalize'>privacy settings</Link></li>
-                            </ul>
+                        {/* SELL WRAPPER  */}
+                        <div className="collapse collapse-arrow bg-base-100 border border-base-300">
+                            <input type="radio" name="my-accordion-2" />
+                            <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">sell</div>
+                            <div className="collapse-content text-sm">
+                                <ul className='flex flex-col gap-3'>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>sell on polka</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>teams</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>forums</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>affiliates</Link></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        {/* HELP WRAPPER  */}
+                        <div className="collapse collapse-arrow bg-base-100 border border-base-300">
+                            <input type="radio" name="my-accordion-2" />
+                            <div className="collapse-title text-base text-[#3e3e3e] font-medium capitalize">help</div>
+                            <div className="collapse-content">
+                                <ul className='flex flex-col gap-3'>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>help center</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>trust and safety</Link></li>
+                                    <li><Link className='text-sm text-[#292929] font-normal capitalize'>privacy settings</Link></li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
 
